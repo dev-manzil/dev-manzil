@@ -8,7 +8,7 @@ Exploring network protocols, system security, and ethical hacking while building
 
 ### 🌟 About Me
 - 💼 **Current Status:** Learning Cybersecurity, Network Systems & Frontend Development 🛡️💻
-- 🎯 **Interests:** Network Protocols, Ethical Hacking, Web Development & System Administration 🌐
+- 🎯 **Interests:** Network Protocols, Ethical Hacking, & Web Development 🌐
 - 🎓 **Education:** Reading CSIT (TU) at Nepathya College | Deep Boarding High School Alumnus
 - 🎨 **Hobbies:** Singing 🎤 | Reading Books 📚 | Badminton 🏸
 ---
