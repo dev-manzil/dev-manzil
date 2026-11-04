@@ -1,17 +1,16 @@
 # Hi there, I'm Manzil! 👋
 
-🚀 **Frontend Developer** *(In Learning Phase)*
+🛡️ **Cybersecurity Enthusiast & Frontend Developer** *(In Learning Phase)*
 
-I build responsive, modern, and user-centric web applications. Currently focused on mastering frontend technologies, expanding my coding skills, and exploring new web tools.
+Exploring network protocols, system security, and ethical hacking while building modern, responsive frontend web applications. Currently focused on understanding network infrastructure, secure web interfaces, and expanding my coding skills.
 
 ---
 
 ### 🌟 About Me
-* 💼 **Current Status:** Frontend Developer in Learning Phase 🚀
-* 🎯 **Interests:** Frontend Development, Continuous Learning & Media Editing 🎬
-* 🎓 **Education:** Reading CSIT (TU) at Nepathya College | Deep Boarding High School Alumnus
-* 🎨 **Hobbies:** Singing 🎤 | Reading Books 📚 | Badminton 🏸
-
+- 💼 **Current Status:** Learning Cybersecurity, Network Systems & Frontend Development 🛡️💻
+- 🎯 **Interests:** Network Protocols, Ethical Hacking, Web Development & System Administration 🌐
+- 🎓 **Education:** Reading CSIT (TU) at Nepathya College | Deep Boarding High School Alumnus
+- 🎨 **Hobbies:** Singing 🎤 | Reading Books 📚 | Badminton 🏸
 ---
 
 *“Always learning, building, and growing.”* ✨
